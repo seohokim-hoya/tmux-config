@@ -52,6 +52,10 @@ Status bar indicates mode:
 sudo apt install tmux git
 git clone https://github.com/seohokim-hoya/tmux-config ~/.tmux
 git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
+
+tmux source ~/.tmux/.tmux.conf
+
+tmux
 ````
 
 Start tmux and press:
